@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beyond Marketing — Digital Marketing Agency | وكالة تسويق إلكتروني</title>
+<meta name="description" content="Strategic digital marketing, creative experiences and data-driven solutions that turn digital potential into real business growth.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500&family=Inter:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07060f;--bg2:#0f0d1d;--card:rgba(255,255,255,.04);--line:rgba(255,255,255,.09);--tx:#f2f0ff;--mu:#a29fbd;--pu:#7c3aed;--pu2:#a855f7;--cy:#22d3ee;--hf:'Space Grotesk',system-ui,sans-serif;--bf:'Inter',system-ui,sans-serif}
+html[lang=ar]{--hf:'Alexandria',system-ui,sans-serif;--bf:'IBM Plex Sans Arabic',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font:400 1rem/1.7 var(--bf);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse at 50% 0,#000 0,transparent 70%);opacity:.5;pointer-events:none;z-index:-1}
+h1,h2,h3{font-family:var(--hf);line-height:1.12;letter-spacing:-.02em}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,92%);margin-inline:auto}
+section{padding:clamp(70px,10vw,120px) 0}
+h2{font-size:clamp(2rem,4.4vw,3.2rem);font-weight:700;margin-bottom:.6em;max-width:18ch}
+p.lead{color:var(--mu);max-width:56ch}
+.btn{display:inline-flex;align-items:center;gap:.5em;padding:.9em 1.5em;border-radius:999px;font-weight:500;border:1px solid var(--line);cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s;font-family:var(--bf);font-size:1rem;color:var(--tx);background:transparent}
+.btn.pri{background:linear-gradient(120deg,var(--pu),var(--pu2));border-color:transparent;box-shadow:0 0 28px rgba(124,58,237,.45)}
+.btn:hover{transform:translateY(-2px)}.btn.pri:hover{box-shadow:0 0 44px rgba(168,85,247,.7)}
+:focus-visible{outline:2px solid var(--cy);outline-offset:3px}
+/* nav */
+nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,backdrop-filter .3s}
+nav.s{background:rgba(7,6,15,.78);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nv{display:flex;align-items:center;justify-content:space-between;height:72px;gap:1rem}
+.logo{font:700 1.3rem var(--hf);display:flex;align-items:center;gap:.5rem}
+.logo i{width:26px;height:26px;border-radius:8px;background:conic-gradient(from 200deg,var(--pu),var(--cy),var(--pu2),var(--pu));display:block}
+.links{display:flex;gap:1.8rem;color:var(--mu);font-size:.95rem}
+.links a{position:relative;padding:.3rem 0;transition:color .2s}
+.links a:after{content:"";position:absolute;inset:auto 0 0;height:2px;background:var(--cy);transform:scaleX(0);transition:transform .3s;transform-origin:left}
+.links a:hover{color:var(--tx)}.links a:hover:after{transform:scaleX(1)}
+.acts{display:flex;gap:.6rem;align-items:center}
+.lang{padding:.5em 1em;font-size:.9rem}
+.burger{display:none;background:none;border:1px solid var(--line);color:var(--tx);border-radius:10px;width:42px;height:42px;font-size:1.2rem;cursor:pointer}
+/* hero */
+.hero{min-height:100vh;display:flex;align-items:center;padding-top:110px;position:relative}
+.hero:before{content:"";position:absolute;width:640px;height:640px;border-radius:50%;background:radial-gradient(circle,rgba(124,58,237,.45),transparent 65%);top:-120px;inset-inline-end:-160px;filter:blur(30px);z-index:-1}
+.hg{display:grid;grid-template-columns:1.05fr 1fr;gap:3rem;align-items:center}
+.hero h1{font-size:clamp(2.6rem,6vw,4.8rem);font-weight:700;margin-bottom:.5em}
+.hero h1 span{display:inline-block;opacity:0;transform:translateY(30px);animation:up .8s cubic-bezier(.2,.7,.2,1) forwards}
+.hero p.lead{margin-bottom:2rem;font-size:1.1rem}
+.cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.trust{color:var(--mu);font-size:.9rem}
+.fade{opacity:0;animation:up .8s .6s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes up{to{opacity:1;transform:none}}
+.stage{position:relative;height:460px;perspective:900px}
+.core{position:absolute;inset:50% auto auto 50%;width:230px;height:230px;margin:-115px 0 0 -115px;transition:transform .2s;transform-style:preserve-3d}
+.core div{position:absolute;inset:0;border-radius:36px;border:1px solid rgba(168,85,247,.6);background:linear-gradient(135deg,rgba(124,58,237,.35),rgba(34,211,238,.12));backdrop-filter:blur(6px);box-shadow:0 0 60px rgba(124,58,237,.5) inset,0 0 50px rgba(124,58,237,.35)}
+.core div:nth-child(1){transform:translateZ(-60px) rotate(12deg)}
+.core div:nth-child(2){transform:rotate(-6deg);animation:fl 7s ease-in-out infinite}
+.core div:nth-child(3){transform:translateZ(60px) rotate(-18deg) scale(.7);border-color:var(--cy);animation:fl 9s ease-in-out infinite reverse}
+@keyframes fl{50%{translate:0 -14px}}
+.fc{position:absolute;padding:.8rem 1rem;border-radius:16px;background:rgba(18,15,36,.72);border:1px solid var(--line);backdrop-filter:blur(12px);font-size:.82rem;color:var(--mu);transition:transform .2s;box-shadow:0 10px 40px rgba(0,0,0,.4)}
+.fc b{display:block;color:var(--tx);font:700 1.25rem var(--hf)}
+.fc.a{top:6%;inset-inline-start:2%}.fc.b{bottom:8%;inset-inline-start:8%}.fc.c{top:20%;inset-inline-end:0;width:190px}
+.fc svg{width:100%;height:46px;margin-top:.3rem}
+.fc path{stroke:var(--cy);stroke-width:2.5;fill:none;stroke-dasharray:300;stroke-dashoffset:300;animation:dr 2.4s 1s ease forwards}
+@keyframes dr{to{stroke-dashoffset:0}}
+.up{color:var(--cy)}
+/* trust */
+.mq{border-block:1px solid var(--line);overflow:hidden;padding:1.4rem 0;direction:ltr}
+.mt{display:flex;gap:4rem;width:max-content;animation:mq 30s linear infinite;color:var(--mu);font:700 1.2rem var(--hf);opacity:.6}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* grids */
+.g{display:grid;gap:1.1rem}
+.g.s{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.sv{padding:1.6rem;border-radius:22px;background:var(--card);border:1px solid var(--line);transition:transform .3s,border-color .3s,box-shadow .3s;display:flex;flex-direction:column;gap:.5rem}
+.sv:hover{transform:translateY(-6px);border-color:var(--pu2);box-shadow:0 20px 50px -20px rgba(124,58,237,.7)}
+.ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(124,58,237,.4),rgba(34,211,238,.2));font-size:1.3rem}
+.sv h3{font-size:1.15rem}.sv p{color:var(--mu);font-size:.93rem;flex:1}
+.sv a{color:var(--cy);font-size:.9rem}
+.sv a:after{content:" →"}[dir=rtl] .sv a:after{content:" ←"}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.why{display:grid;gap:.8rem}
+.why div{padding:1.1rem 1.3rem;border-radius:18px;border:1px solid var(--line);background:var(--card);display:flex;gap:1rem;align-items:center}
+.why b{font-family:var(--hf)}.why small{display:block;color:var(--mu)}
+.st{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;text-align:center}
+.st div{padding:2rem 1rem;border-radius:22px;background:linear-gradient(180deg,rgba(124,58,237,.18),transparent);border:1px solid var(--line)}
+.st b{font:700 3rem var(--hf);color:var(--cy);display:block}
+.st span{color:var(--mu)}
+.note{color:var(--mu);font-size:.8rem;margin-top:1rem;text-align:center}
+.tl{display:grid;grid-template-columns:repeat(5,1fr);gap:1rem;position:relative}
+.tl:before{content:"";position:absolute;top:21px;inset-inline:5%;height:2px;background:linear-gradient(90deg,var(--pu),var(--cy));opacity:.6}
+.tl div{position:relative;padding-top:3.4rem}
+.tl em{position:absolute;top:0;width:44px;height:44px;border-radius:50%;background:var(--bg);border:2px solid var(--pu2);display:grid;place-items:center;font:700 1rem var(--hf);font-style:normal;box-shadow:0 0 20px rgba(124,58,237,.6)}
+.tl h3{font-size:1.1rem}.tl p{color:var(--mu);font-size:.9rem}
+.fin{text-align:center;padding:4rem 1.5rem;border-radius:32px;border:1px solid var(--line);background:radial-gradient(ellipse at 50% 0,rgba(124,58,237,.4),transparent 70%),var(--bg2)}
+.fin h2{margin-inline:auto}.fin p{margin:0 auto 1.8rem}
+form{display:grid;gap:.9rem;grid-template-columns:1fr 1fr;text-align:start;margin-top:2rem}
+form .f{grid-column:1/-1}
+label{display:grid;gap:.3rem;font-size:.85rem;color:var(--mu)}
+input,select,textarea{background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:12px;padding:.8em 1em;color:var(--tx);font:inherit}
+select option{background:#14112a}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--cy);border-color:transparent}
+#ok{display:none;color:var(--cy);font-weight:500;margin-top:1rem}
+footer{border-top:1px solid var(--line);padding:3rem 0 2rem;color:var(--mu);font-size:.9rem}
+.fg{display:flex;justify-content:space-between;flex-wrap:wrap;gap:2rem}
+.fg nav{position:static;display:flex;gap:1.2rem;flex-wrap:wrap;background:none;border:0}
+.wa{position:fixed;bottom:22px;inset-inline-end:22px;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;font-size:1.6rem;box-shadow:0 8px 30px rgba(37,211,102,.45);z-index:60}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+@media(max-width:900px){.links,.acts .btn.pri{display:none}.burger{display:block}
+.links.open{display:flex;flex-direction:column;position:absolute;top:72px;inset-inline:0;background:rgba(7,6,15,.96);padding:1.2rem 4%;gap:1rem;border-bottom:1px solid var(--line)}
+.hg,.two{grid-template-columns:1fr}.stage{height:340px;order:-1}.core{transform:scale(.75)}.fc.c{display:none}
+.tl{grid-template-columns:1fr}.tl:before{display:none}.tl div{padding:0 0 0 3.6rem;padding-inline-start:3.6rem}.tl em{inset-inline-start:0}form{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.hero h1 span,.fade,.rv{opacity:1;transform:none}.fc path{stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+<nav id="nav"><div class="wrap nv">
+ <a href="#top" class="logo"><i></i>Beyond</a>
+ <div class="links" id="links">
+  <a href="#services" data-i="n1"></a><a href="#why" data-i="n2"></a><a href="#process" data-i="n3"></a><a href="#contact" data-i="n4"></a>
+ </div>
+ <div class="acts">
+  <button class="btn lang" id="lang" aria-label="Language">العربية</button>
+  <a href="#contact" class="btn pri" data-i="start"></a>
+  <button class="burger" id="bg" aria-label="Menu">☰</button>
+ </div>
+</div></nav>
+
+<main id="top">
+<section class="hero"><div class="wrap hg">
+ <div>
+  <h1 id="h1"></h1>
+  <p class="lead fade" data-i="hd"></p>
+  <div class="cta fade"><a href="#services" class="btn pri" data-i="c1"></a><a href="#contact" class="btn" data-i="c2"></a></div>
+  <div class="trust fade" data-i="tr"></div>
+ </div>
+ <div class="stage" id="stage" aria-hidden="true">
+  <div class="core" id="core"><div></div><div></div><div></div></div>
+  <div class="fc a" data-d="14"><span data-i="f1"></span><b class="up">ROAS ↑</b></div>
+  <div class="fc c" data-d="26"><span data-i="f2"></span><svg viewBox="0 0 160 46"><path d="M2 40 C30 38 40 20 62 24 S100 8 122 14 150 4 158 3"/></svg></div>
+  <div class="fc b" data-d="20"><span data-i="f3"></span><b>CPA ↓</b></div>
+ </div>
+</div></section>
+
+<div class="mq" aria-hidden="true"><div class="mt" id="mt"></div></div>
+
+<section id="about"><div class="wrap two">
+ <div class="rv"><h2 data-i="ab"></h2><p class="lead" data-i="abp"></p></div>
+ <div class="why rv" id="why">
+  <div><span class="ic">◎</span><span><b data-i="w1"></b><small data-i="w1d"></small></span></div>
+  <div><span class="ic">✦</span><span><b data-i="w2"></b><small data-i="w2d"></small></span></div>
+  <div><span class="ic">↗</span><span><b data-i="w3"></b><small data-i="w3d"></small></span></div>
+  <div><span class="ic">▤</span><span><b data-i="w4"></b><small data-i="w4d"></small></span></div>
+  <div><span class="ic">⚙</span><span><b data-i="w5"></b><small data-i="w5d"></small></span></div>
+ </div>
+</div></section>
+
+<section id="services"><div class="wrap">
+ <h2 class="rv" data-i="sv"></h2><p class="lead rv" data-i="svp" style="margin-bottom:2.2rem"></p>
+ <div class="g s" id="sg"></div>
+</div></section>
+
+<section id="why"><div class="wrap">
+ <div class="st rv" id="st">
+  <div><b data-t="0">0</b><span data-i="s1"></span></div>
+  <div><b data-t="0">0</b><span data-i="s2"></span></div>
+  <div><b data-t="0">0</b><span data-i="s3"></span></div>
+  <div><b data-t="0">0</b><span data-i="s4"></span></div>
+ </div>
+ <p class="note" data-i="sn"></p>
+</div></section>
+
+<section id="process"><div class="wrap">
+ <h2 class="rv" data-i="pr"></h2>
+ <div class="tl rv" style="margin-top:2.5rem">
+  <div><em>1</em><h3 data-i="p1"></h3><p data-i="p1d"></p></div>
+  <div><em>2</em><h3 data-i="p2"></h3><p data-i="p2d"></p></div>
+  <div><em>3</em><h3 data-i="p3"></h3><p data-i="p3d"></p></div>
+  <div><em>4</em><h3 data-i="p4"></h3><p data-i="p4d"></p></div>
+  <div><em>5</em><h3 data-i="p5"></h3><p data-i="p5d"></p></div>
+ </div>
+</div></section>
+
+<section id="contact"><div class="wrap"><div class="fin rv">
+ <h2 data-i="fh"></h2><p class="lead" data-i="fp"></p>
+ <form id="frm" novalidate>
+  <label><span data-i="l1"></span><input name="name" required autocomplete="name"></label>
+  <label><span data-i="l2"></span><input name="email" type="email" required autocomplete="email"></label>
+  <label><span data-i="l3"></span><input name="company" autocomplete="organization"></label>
+  <label><span data-i="l4"></span><select name="service" id="sel"></select></label>
+  <label class="f"><span data-i="l5"></span><textarea name="msg" rows="3"></textarea></label>
+  <div class="f"><button class="btn pri" type="submit" data-i="send"></button><p id="ok" role="status" data-i="ok"></p></div>
+ </form>
+</div></div></section>
+</main>
+
+<footer><div class="wrap fg">
+ <div><a href="#top" class="logo"><i></i>Beyond</a><p data-i="ft" style="max-width:34ch;margin-top:.6rem"></p></div>
+ <nav><a href="#services" data-i="n1"></a><a href="#process" data-i="n3"></a><a href="#contact" data-i="n4"></a><a href="#" data-i="pp"></a><a href="#" data-i="tc"></a></nav>
+</div></footer>
+<a class="wa" href="https://wa.me/0000000000" target="_blank" rel="noopener" aria-label="WhatsApp">✆</a>
+
+<script>
+// TODO: replace WhatsApp number (wa.me/…), logos, and stat targets (data-t) with real, documented company data.
+const T={
+en:{n1:"Services",n2:"Why us",n3:"Process",n4:"Contact",start:"Get Started",
+h1:"We Turn Digital Potential Into Real Business Growth.",
+hd:"Strategic digital marketing, creative experiences, and data-driven solutions designed to help your business grow faster and smarter.",
+c1:"Explore Our Services",c2:"Book a Free Consultation",tr:"Trusted by ambitious brands",f1:"Return on ad spend",f2:"Organic growth",f3:"Cost per acquisition",
+ab:"One system for growth, not ten separate services.",abp:"Beyond Marketing blends creativity, technology and analytics so every campaign connects to a measurable business goal.",
+w1:"Data-driven decisions",w1d:"Every move is backed by numbers.",w2:"Creative strategy",w2d:"Ideas that stand out and convert.",w3:"Performance focus",w3d:"We optimize for revenue, not vanity.",w4:"Transparent reporting",w4d:"Clear dashboards, no surprises.",w5:"Customized solutions",w5d:"Built around your business.",
+sv:"Our Services",svp:"Ten services that work together as one growth engine.",
+s1:"Successful projects",s2:"Client retention",s3:"Campaigns managed",s4:"Industries served",sn:"Placeholder values — replace with verified company figures.",
+pr:"How we work",p1:"Discovery",p1d:"Understand your business, goals and challenges.",p2:"Strategy",p2d:"Build a plan matched to your market.",p3:"Execution",p3d:"Launch campaigns, designs and content.",p4:"Optimization",p4d:"Analyze results and improve performance.",p5:"Growth",p5d:"Scale what works for lasting results.",
+fh:"Ready to Grow Your Business?",fp:"Tell us your goal. We reply with a clear next step.",
+l1:"Full name",l2:"Business email",l3:"Company name",l4:"Service required",l5:"Tell us about your project",send:"Book Your Free Consultation",ok:"Thank you! We received your request and will contact you shortly.",
+ft:"Strategic digital marketing built for measurable growth.",pp:"Privacy Policy",tc:"Terms & Conditions",ex:"Explore service",
+S:[["⌕","SEO","Rank higher and earn qualified organic traffic."],["◍","Social Media Marketing","Content and community that drive engagement."],["◈","Google Ads & Paid Advertising","Campaigns built around conversions and ROAS."],["✎","Content Marketing","Articles, video and design that attract and convert."],["❖","Branding & Visual Identity","A memorable identity across every touchpoint."],["▣","Website Design & Development","Fast, responsive sites built to convert."],["✉","Email Marketing","Automated flows that nurture and retain."],["⌖","Marketing Strategy & Consulting","A clear map from goals to channels."],["↗","Performance Marketing","Lower acquisition cost, higher returns."],["▥","Analytics & Reporting","Dashboards that show what really works."]]},
+ar:{n1:"الخدمات",n2:"لماذا نحن",n3:"آلية العمل",n4:"تواصل معنا",start:"ابدأ الآن",
+h1:"نحوّل الإمكانات الرقمية إلى نمو حقيقي لأعمالك.",
+hd:"تسويق رقمي استراتيجي، وتجارب إبداعية، وحلول مبنية على البيانات لتنمو شركتك بسرعة وذكاء.",
+c1:"استكشف خدماتنا",c2:"احجز استشارة مجانية",tr:"موثوقون لدى علامات تجارية طموحة",f1:"العائد على الإنفاق الإعلاني",f2:"النمو العضوي",f3:"تكلفة اكتساب العميل",
+ab:"منظومة واحدة للنمو، لا عشر خدمات منفصلة.",abp:"نجمع الإبداع والتكنولوجيا والتحليل حتى ترتبط كل حملة بهدف تجاري قابل للقياس.",
+w1:"قرارات مبنية على البيانات",w1d:"كل خطوة مدعومة بالأرقام.",w2:"استراتيجية إبداعية",w2d:"أفكار تتميز وتحقق تحويلات.",w3:"تركيز على الأداء",w3d:"نحسّن من أجل الإيرادات لا الأرقام الشكلية.",w4:"تقارير شفافة",w4d:"لوحات واضحة بلا مفاجآت.",w5:"حلول مخصصة",w5d:"مصممة حول نشاطك.",
+sv:"خدماتنا",svp:"عشر خدمات تعمل معاً كمحرك واحد للنمو.",
+s1:"مشروعات ناجحة",s2:"الاحتفاظ بالعملاء",s3:"حملات تمت إدارتها",s4:"قطاعات خدمناها",sn:"قيم مؤقتة — استبدلها بأرقام الشركة الموثقة.",
+pr:"كيف نعمل",p1:"الاكتشاف",p1d:"نفهم نشاطك وأهدافك وتحدياتك.",p2:"الاستراتيجية",p2d:"نبني خطة تناسب سوقك.",p3:"التنفيذ",p3d:"نطلق الحملات والتصميمات والمحتوى.",p4:"التحسين",p4d:"نحلل النتائج ونرفع الأداء.",p5:"النمو",p5d:"نوسّع ما ينجح لنتائج مستدامة.",
+fh:"هل أنت مستعد لتنمية أعمالك؟",fp:"أخبرنا بهدفك، وسنرد عليك بخطوة تالية واضحة.",
+l1:"الاسم الكامل",l2:"البريد الإلكتروني للعمل",l3:"اسم الشركة",l4:"الخدمة المطلوبة",l5:"حدثنا عن مشروعك",send:"احجز استشارتك المجانية",ok:"شكراً لك! استلمنا طلبك وسنتواصل معك قريباً.",
+ft:"تسويق رقمي استراتيجي لنمو قابل للقياس.",pp:"سياسة الخصوصية",tc:"الشروط والأحكام",ex:"استكشف الخدمة",
+S:[["⌕","تحسين محركات البحث SEO","ترتيب أعلى وزيارات عضوية مؤهلة."],["◍","التسويق عبر السوشيال ميديا","محتوى ومجتمع يرفعان التفاعل."],["◈","إعلانات جوجل والإعلانات المدفوعة","حملات مبنية على التحويلات والعائد."],["✎","تسويق المحتوى","مقالات وفيديو وتصميم تجذب وتحوّل."],["❖","الهوية البصرية","هوية لا تُنسى في كل نقطة تواصل."],["▣","تصميم وتطوير المواقع","مواقع سريعة ومتجاوبة مصممة للتحويل."],["✉","التسويق بالبريد","مسارات آلية ترعى العملاء وتحتفظ بهم."],["⌖","الاستراتيجية والاستشارات","خريطة واضحة من الأهداف إلى القنوات."],["↗","التسويق بالأداء","تكلفة اكتساب أقل وعائد أعلى."],["▥","التحليلات والتقارير","لوحات توضح ما ينجح فعلاً."]]}};
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+let L=localStorage.getItem('l')||'en';try{}catch(e){}
+function setLang(l){L=l;const d=T[l];document.documentElement.lang=l;document.documentElement.dir=l=='ar'?'rtl':'ltr';
+ $$('[data-i]').forEach(e=>e.textContent=d[e.dataset.i]);
+ $('#h1').innerHTML=d.h1.split(' ').map((w,i)=>`<span style="animation-delay:${i*70}ms">${w}</span> `).join('');
+ $('#lang').textContent=l=='ar'?'English':'العربية';
+ $('#sg').innerHTML=d.S.map((s,i)=>`<article class="sv rv in"><span class="ic">${s[0]}</span><h3>${s[1]}</h3><p>${s[2]}</p><a href="#contact" data-s="${i}">${d.ex}</a></article>`).join('');
+ $('#sel').innerHTML=d.S.map(s=>`<option>${s[1]}</option>`).join('');
+ document.title=l=='ar'?'Beyond — وكالة تسويق إلكتروني':'Beyond Marketing — Digital Marketing Agency';
+ try{localStorage.setItem('l',l)}catch(e){}}
+$('#lang').onclick=()=>setLang(L=='en'?'ar':'en');
+$('#bg').onclick=()=>$('#links').classList.toggle('open');
+$$('#links a').forEach(a=>a.onclick=()=>$('#links').classList.remove('open'));
+addEventListener('scroll',()=>$('#nav').classList.toggle('s',scrollY>30),{passive:true});
+$('#mt').innerHTML=Array(2).fill(['Client One','Client Two','Client Three','Client Four','Client Five','Client Six'].map(n=>`<span>${n}</span>`).join('')).join('');
+// reveal + count-up
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+ e.target.querySelectorAll('[data-t]').forEach(b=>{const t=+b.dataset.t;let n=0;const st=()=>{n+=Math.max(1,t/50);b.textContent=n>=t?t:Math.floor(n);if(n<t)requestAnimationFrame(st)};t&&st()});io.unobserve(e.target)}),{threshold:.2});
+$$('.rv').forEach(e=>io.observe(e));
+// mouse parallax (desktop only)
+if(matchMedia('(hover:hover) and (pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+ $('#stage').addEventListener('mousemove',e=>{const r=e.currentTarget.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+  $('#core').style.transform=`rotateY(${x*24}deg) rotateX(${-y*24}deg)`;
+  $$('.fc').forEach(f=>f.style.transform=`translate(${x*f.dataset.d*-1}px,${y*f.dataset.d*-1}px)`)});}
+// form
+$('#frm').addEventListener('submit',e=>{e.preventDefault();const f=e.target;
+ if(!f.name.value.trim()||!/\S+@\S+\.\S+/.test(f.email.value)){(f.name.value.trim()?f.email:f.name).focus();return}
+ $('#ok').style.display='block';f.reset()}); // TODO: connect to your backend / CRM endpoint
+setLang(L);
+</script>
+</body>
+</html>
